@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d90416">
+<title>VORTIX XITERS | Premium Gaming Store</title>
+<style>
+:root{--red:#e50920;--red2:#b80016;--gold:#d6ad55;--ink:#17171b;--muted:#686873;--line:#eee7e7}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff}
+header{position:sticky;top:0;z-index:10;background:#fffF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{max-width:1150px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:18px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}.brand img{width:52px;height:52px;object-fit:cover;border-radius:50%;border:2px solid var(--gold)}
+.brand-name{font-weight:950;letter-spacing:.5px;font-size:clamp(17px,3vw,24px);white-space:nowrap}.brand-name span{color:var(--gold);text-shadow:0 1px 0 #7a5414}
+nav{display:flex;gap:20px;align-items:center}nav a{color:#29292e;text-decoration:none;font-weight:700;font-size:14px}
+.btn{border:0;border-radius:999px;padding:13px 20px;background:linear-gradient(110deg,var(--red2),#ff263b);color:white;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;box-shadow:0 9px 22px #e5092026}
+.btn.light{background:#fff;color:var(--red2);border:1px solid #f2c7cc;box-shadow:none}.btn.small{padding:10px 15px;font-size:13px}
+.hero{overflow:hidden;position:relative;text-align:center;padding:76px 20px 70px;background:radial-gradient(ellipse at 85% 35%,#ffdadd 0,transparent 40%),linear-gradient(135deg,#fff 35%,#fff4f5)}
+.eyebrow{display:inline-block;padding:10px 17px;border-radius:30px;background:#ffe8eb;color:#a60015;font-weight:900;letter-spacing:1px;font-size:13px}
+h1{font-size:clamp(38px,7vw,72px);line-height:1.03;letter-spacing:-2px;margin:24px 0 12px;font-weight:950}
+h1 span{color:var(--red)}.goldline{color:#9b741f;text-shadow:0 1px 0 #f4e2b7}
+.tagline{letter-spacing:3px;font-size:14px;font-weight:900}.hero p{max-width:680px;margin:22px auto;color:#5f5f68;line-height:1.8;font-size:17px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+section{max-width:1150px;margin:auto;padding:58px 20px}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:34px;margin:0 0 10px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 12px 35px #2500060b}
+.product-img{height:180px;background:linear-gradient(135deg,#1b1b20,#3a1118);display:flex;align-items:center;justify-content:center;color:#f3d58f;font-weight:900;letter-spacing:2px;font-size:24px;overflow:hidden}
+.product-img img{width:100%;height:100%;object-fit:cover}.card-body{padding:22px}.card h3{font-size:21px;margin:0 0 7px}.sub{font-size:12px;color:var(--red);font-weight:900;letter-spacing:1px}.desc{color:var(--muted);line-height:1.6;font-size:14px}
+.features{padding-left:18px;color:#45454e;line-height:1.9;font-size:14px}.price-row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.price{background:#fff5f6;border:1px solid #f4d9dc;border-radius:12px;padding:10px 12px;font-weight:850;font-size:14px}.price small{display:block;color:#777;font-weight:600;margin-bottom:3px}
+.card-actions{display:flex;gap:9px;flex-wrap:wrap}.card-actions .btn{flex:1}
+.trust-section{padding:22px 20px 34px;max-width:900px}.trust-section .section-head{margin-bottom:14px}.trust-section .section-head h2{font-size:22px}.trust-section .section-head p{font-size:13px}.trust-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.trust-card{min-width:0;padding:14px 8px;text-align:center;border:1px solid #f2d5d8;border-radius:14px;background:#fff;box-shadow:0 5px 16px #e5092010}.trust-icon{width:28px;height:28px;margin:0 auto 7px;color:var(--red);display:block}.trust-icon svg{width:100%;height:100%;display:block;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.trust-card h3{margin:0;font-size:clamp(10px,2.8vw,14px);line-height:1.25;color:#b80016}.trust-card p{display:none}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.info{padding:20px;border:1px solid var(--line);border-radius:16px}.info b{display:block;margin-bottom:7px}.info p{color:var(--muted);font-size:14px;line-height:1.5;margin:0}
+footer{background:#17171b;color:white;padding:35px 20px;text-align:center}footer strong{color:var(--gold);letter-spacing:1px}footer p{color:#c9c9ce;font-size:13px}
+.admin-link{display:inline-block;color:#777;text-decoration:none;font-size:12px;margin-top:12px}
+.modal{display:none;position:fixed;inset:0;background:#0009;z-index:30;align-items:center;justify-content:center;padding:15px}.modal.show{display:flex}.panel{background:white;border-radius:18px;width:min(680px,100%);max-height:90vh;overflow:auto;padding:22px}.panel h2{margin-top:0}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:13px;font-weight:800}.field input,.field textarea{width:100%;padding:11px;border:1px solid #ddd;border-radius:9px;font:inherit}.field textarea{min-height:80px}.admin-product{border:1px solid #eee;padding:12px;border-radius:12px;margin:10px 0}.notice{font-size:12px;color:#7b5a1d;background:#fff7e6;padding:11px;border-radius:9px;line-height:1.5}
+.cartcount{background:#fff;color:var(--red);border-radius:50%;padding:3px 8px;margin-left:5px}
+/* Responsive layout: desktop, tablet and mobile */
+@media (max-width: 900px) {
+  .nav { gap: 12px; padding-left: 16px; padding-right: 16px; }
+  nav { gap: 13px; }
+  nav a { font-size: 13px; }
+  .brand-name { font-size: clamp(16px, 2.2vw, 21px); }
+}
+@media (max-width: 700px) {
+  header .nav {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 10px;
+    row-gap: 10px;
+    padding: 10px 12px;
+  }
+  .brand { min-width: 0; gap: 8px; }
+  .brand img { width: 42px; height: 42px; flex: 0 0 42px; }
+  .brand-name { font-size: clamp(14px, 4.2vw, 19px); letter-spacing: .2px; white-space: nowrap; }
+  header .nav > nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    width: 100%;
+    padding: 3px 0 2px;
+  }
+  header .nav > nav a { font-size: 13px; padding: 4px 0; }
+  header .nav > .btn { grid-column: 2; grid-row: 1; white-space: nowrap; }
+  .hero { padding: 54px 16px 50px; }
+  h1 { font-size: clamp(36px, 10vw, 54px); letter-spacing: -1.2px; }
+  .tagline { letter-spacing: 1.2px; font-size: 11px; }
+  .hero p { font-size: 15px; line-height: 1.65; }
+  section { padding: 44px 15px; }
+  .section-head h2 { font-size: 28px; }
+  .grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .trust-section { padding: 18px 12px 28px; }
+  .trust-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .trust-card { padding: 12px 5px; border-radius: 12px; }
+  .trust-icon { width: 24px; height: 24px; margin-bottom: 6px; }
+  .product-img { height: 190px; }
+  .card-body { padding: 18px; }
+  .panel { padding: 18px; max-height: 88vh; }
+}
+@media (max-width: 360px) {
+  header .nav { padding-left: 9px; padding-right: 9px; column-gap: 6px; }
+  .brand { gap: 6px; }
+  .brand img { width: 38px; height: 38px; flex-basis: 38px; }
+  .brand-name { font-size: 13px; letter-spacing: 0; }
+  header .nav > .btn { padding: 9px 10px; font-size: 12px; }
+  header .nav > nav { gap: 7px 15px; }
+  .price-row { gap: 7px; }
+  .price { padding: 9px; font-size: 12px; }
+}
+</style></head>
+<body>
+<header><div class="nav">
+ <div class="brand"><img src="assets/vortix-logo-original.png" alt="VORTIX XITERS logo"><div class="brand-name">VORTIX <span>XITERS</span></div></div>
+ <nav><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#support">Support</a></nav>
+ <button class="btn small" onclick="openCart()">🛒 Cart <span class="cartcount" id="cartCount">0</span></button>
+</div></header>
+<main>
+<div class="hero" id="home"><span class="eyebrow">♛ PREMIUM GAMING STORE</span>
+<h1>VORTIX <span class="goldline">XITERS</span></h1><div class="tagline">YOUR ULTIMATE GAMING DESTINATION</div>
+<p>Get premium gaming products, digital tools and creator upgrades with clear product details and friendly Discord support.</p>
+<div class="actions"><a class="btn" href="#products">🎮 Explore Products →</a><a class="btn light" target="_blank" rel="noopener" href="https://discord.gg/DyKkYQ3gkH">◎ Join Discord</a></div>
+</div>
+<section id="products"><div class="section-head"><h2>Our Products</h2><p>Choose a product and create your order through our Discord ticket support.</p></div><div class="grid" id="productGrid"></div></section>
+
+<section id="about"><div class="section-head"><h2>Why VORTIX XITERS?</h2><p>Clear product information with support when you need it.</p></div>
+<div class="info-grid"><div class="info"><b>🎮 Gaming Products</b><p>Digital tools and gaming-focused products in one place.</p></div><div class="info"><b>🔒 Customer First</b><p>Product details and available plans shown clearly.</p></div><div class="info"><b>🎧 Discord Support</b><p>Contact the server and create a ticket for help with an order.</p></div><div class="info"><b>⭐ Premium Experience</b><p>A clean store experience with a red, white and gold identity.</p></div></div></section>
+<section id="support"><div class="section-head"><h2>Need Help?</h2><p>Join our Discord server and create a ticket for product or order support.</p><a class="btn" target="_blank" rel="noopener" href="https://discord.gg/DyKkYQ3gkH">Open Discord Support →</a></div></section>
+<section id="trust" class="trust-section"><div class="section-head"><h2>Why Customers Choose Us</h2></div>
+<div class="trust-grid">
+ <article class="trust-card"><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>1000+ Customers</h3></article>
+ <article class="trust-card"><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>100% Secure</h3></article>
+ <article class="trust-card"><span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 14v-3a9 9 0 0 1 18 0v3"/><path d="M5 14h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a3 3 0 0 1-3-3v-2a2 2 0 0 1 2-2Zm14 0h-2a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a3 3 0 0 0 3-3v-2a2 2 0 0 0-2-2Z"/><path d="M21 18v1a4 4 0 0 1-4 4h-2"/></svg></span><h3>24/7 Support</h3></article>
+</div></section>
+</main>
+<footer><strong>VORTIX XITERS</strong><p>Premium Gaming Store · Discord Support</p><span class="admin-link">Admin access: open this site with ?admin=1</span></footer>
+<div class="modal" id="adminLoginModal"><div class="panel"><button style="float:right" onclick="closeModal('adminLoginModal')">✕</button><h2>Admin Login</h2><div class="notice">Demo access gate only; it is not secure authentication. Do not deploy with real private admin data until server-side login is configured.</div><div class="field"><label>Admin passcode</label><input id="adminPasscode" type="password" autocomplete="current-password" placeholder="Enter demo passcode"></div><button class="btn" onclick="checkAdminLogin()">Login</button></div></div>
+<div class="modal" id="adminModal"><div class="panel"><button style="float:right" onclick="closeModal('adminModal')">✕</button><h2>Admin Panel</h2>
+<div class="notice"><b>Important:</b> This is a browser-only demo panel. Products and photos are saved in this browser only. A password inside a static website cannot securely protect admin data from visitors; real private admin access needs server-side authentication and a database (for example, Netlify Functions plus an auth provider). Never use this demo for sensitive information.</div>
+<h3>Add / Update Product</h3><div class="field"><label>Product name</label><input id="pName" placeholder="Product name"></div>
+<div class="field"><label>Subtitle</label><input id="pSub" placeholder="Short tagline"></div>
+<div class="field"><label>Description</label><textarea id="pDesc" placeholder="Product description"></textarea></div>
+<div class="field"><label>Features (one per line)</label><textarea id="pFeatures"></textarea></div>
+<div class="field"><label>30 Days price (INR)</label><input id="p30" type="number" min="0"></div>
+<div class="field"><label>30 Days price (USD)</label><input id="p30usd" type="number" min="0"></div>
+<div class="field"><label>Lifetime price (INR)</label><input id="pLife" type="number" min="0"></div>
+<div class="field"><label>Lifetime price (USD)</label><input id="pLifeusd" type="number" min="0"></div>
+<div class="field"><label>Product photo (JPG, PNG, WEBP — maximum 3 MB)</label><input id="pPhoto" type="file" accept="image/jpeg,image/png,image/webp"><small id="photoHint">Maximum file size: 3 MB.</small></div>
+<div class="field"><label><input id="pPublished" type="checkbox" checked style="width:auto"> Publish product (visible to customers)</label></div>
+<button class="btn" onclick="saveProduct()">Save Product</button><h3>Existing Products</h3><div id="adminList"></div>
+</div></div>
+<div class="modal" id="cartModal"><div class="panel"><button style="float:right" onclick="closeModal('cartModal')">✕</button><h2>Your Cart</h2><div id="cartItems">Your cart is empty.</div><p><a class="btn" target="_blank" rel="noopener" href="https://discord.gg/DyKkYQ3gkH">Continue on Discord →</a></p></div></div>
+<script>
+const initial=[{id:1,name:"ULTIMATE OPTIMIZER",sub:"ULTIMATE PERFORMANCE",desc:"One Optimizer. Smoother Performance. Better Experience.",features:["Enhanced FPS & Performance","Advanced Engine Optimization","Custom Registry Tweaks","Reduced Lag & Smoother Gameplay","Compatible with All Windows Systems","Supports All Major Emulators & Emulator Games"],p30:500,p30usd:5,pLife:1000,pLifeusd:10,photo:""}];
+let products=JSON.parse(localStorage.getItem("vx_products")||"null")||initial;
+let cart=[];
+function persist(){localStorage.setItem("vx_products",JSON.stringify(products));render()}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(){document.getElementById("productGrid").innerHTML=products.filter(p=>p.published!==false).map(p=>`<article class="card"><div class="product-img">${p.photo?`<img src="${p.photo}" alt="${esc(p.name)}">`:"VORTIX XITERS"}</div><div class="card-body"><div class="sub">${esc(p.sub)}</div><h3>${esc(p.name)}</h3><p class="desc">${esc(p.desc)}</p><ul class="features">${(p.features||[]).map(f=>`<li>${esc(f)}</li>`).join("")}</ul><div class="price-row"><div class="price"><small>30 Days</small>₹${Number(p.p30).toLocaleString("en-IN")} / $${esc(p.p30usd)}</div><div class="price"><small>Lifetime</small>₹${Number(p.pLife).toLocaleString("en-IN")} / $${esc(p.pLifeusd)}</div></div><div class="card-actions"><button class="btn small" onclick="addCart(${p.id})">Add to Cart</button><a class="btn light small" target="_blank" rel="noopener" href="https://discord.gg/DyKkYQ3gkH">Buy Now</a></div></div></article>`).join("")||"<p>No products yet.</p>";updateCart()}
+function updateCart(){document.getElementById("cartCount").textContent=cart.length}
+function addCart(id){let p=products.find(x=>x.id===id);if(p)cart.push(p);updateCart();alert("Added to cart. Continue to Discord to create your order ticket.")}
+function openCart(){document.getElementById("cartItems").innerHTML=cart.length?cart.map((p,i)=>`<div class="admin-product">${esc(p.name)} <button onclick="cart.splice(${i},1);openCart()">Remove</button></div>`).join(""):"Your cart is empty.";document.getElementById("cartModal").classList.add("show")}
+function openAdmin(){document.getElementById("adminLoginModal").classList.add("show")}
+function checkAdminLogin(){const code=document.getElementById("adminPasscode").value;if(code!=="VXADMIN2026"){alert("Incorrect passcode");return}closeModal("adminLoginModal");document.getElementById("adminPasscode").value="";document.getElementById("adminModal").classList.add("show");refreshAdminList()}
+function refreshAdminList(){document.getElementById("adminList").innerHTML=products.map(p=>`<div class="admin-product"><b>${esc(p.name)}</b> ${p.published===false?"(Unpublished)":"(Published)"}<br>30 Days: ₹${p.p30} / ${p.p30usd} · Lifetime: ₹${p.pLife} / ${p.pLifeusd}<br><button onclick="editProduct(${p.id})">Edit</button> <button onclick="deleteProduct(${p.id})">Delete</button> <button onclick="togglePublish(${p.id})">${p.published===false?"Publish":"Unpublish"}</button></div>`).join("")}
+function closeModal(id){document.getElementById(id).classList.remove("show")}
+function togglePublish(id){const p=products.find(x=>x.id===id);if(!p)return;p.published=p.published===false;persist();refreshAdminList()}
+function editProduct(id){let p=products.find(x=>x.id===id);if(!p)return;document.getElementById("pName").value=p.name;document.getElementById("pSub").value=p.sub;document.getElementById("pDesc").value=p.desc;document.getElementById("pFeatures").value=(p.features||[]).join("\n");document.getElementById("p30").value=p.p30;document.getElementById("p30usd").value=p.p30usd;document.getElementById("pLife").value=p.pLife;document.getElementById("pLifeusd").value=p.pLifeusd;document.getElementById("pPublished").checked=p.published!==false;window.editingId=id}
+function deleteProduct(id){if(confirm("Delete this product?")){products=products.filter(p=>p.id!==id);persist();openAdmin()}}
+function saveProduct(){
+ const file=document.getElementById("pPhoto").files[0];
+ if(file && file.size>3*1024*1024){alert("Photo must be 3 MB or smaller.");return}
+ if(file && !["image/jpeg","image/png","image/webp"].includes(file.type)){alert("Please upload JPG, PNG or WEBP.");return}
+ const finish=photo=>{
+  const old=products.find(x=>x.id===window.editingId)||{};
+  const p={id:window.editingId||Date.now(),name:document.getElementById("pName").value.trim(),sub:document.getElementById("pSub").value.trim(),desc:document.getElementById("pDesc").value.trim(),features:document.getElementById("pFeatures").value.split("\n").map(x=>x.trim()).filter(Boolean),p30:Number(document.getElementById("p30").value||0),p30usd:Number(document.getElementById("p30usd").value||0),pLife:Number(document.getElementById("pLife").value||0),pLifeusd:Number(document.getElementById("pLifeusd").value||0),photo:photo||old.photo||"",published:document.getElementById("pPublished").checked};
+  if(!p.name){alert("Enter product name");return}
+  const i=products.findIndex(x=>x.id===p.id);if(i>=0)products[i]=p;else products.push(p);
+  try{localStorage.setItem("vx_products",JSON.stringify(products))}catch(e){alert("Browser storage is full. Try a smaller photo (under 1.5 MB) or use a real image storage service.");return}
+  window.editingId=null;document.querySelectorAll("#adminModal input,#adminModal textarea").forEach(x=>{if(x.type!=="file"&&x.type!=="checkbox")x.value=""});document.getElementById("pPhoto").value="";document.getElementById("pPublished").checked=true;render();refreshAdminList();
+ };
+ if(file){const reader=new FileReader();reader.onload=()=>{const img=new Image();img.onload=()=>{const max=1400,scale=Math.min(1,max/Math.max(img.width,img.height));const canvas=document.createElement("canvas");canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);canvas.getContext("2d").drawImage(img,0,0,canvas.width,canvas.height);let data=canvas.toDataURL("image/jpeg",0.82);if(data.length>2.2*1024*1024)data=canvas.toDataURL("image/jpeg",0.65);finish(data)};img.onerror=()=>alert("Could not read this image.");img.src=reader.result};reader.readAsDataURL(file)}else finish("");
+}
+render();
+if(new URLSearchParams(location.search).get("admin")==="1")openAdmin();
+document.addEventListener("keydown",e=>{if(e.ctrlKey&&e.shiftKey&&e.key.toLowerCase()==="a"){e.preventDefault();openAdmin()}});
+</script></body></html>
